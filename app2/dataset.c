@@ -38,6 +38,7 @@ STUDENT *createDataSet(int maxStudents)
 	}
 	p->length = maxStudents;
 	p->count = 0;
+	return p;
 }
 
 void destroyDataSet(STUDENT *p)
